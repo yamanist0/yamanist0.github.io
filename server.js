@@ -21,7 +21,7 @@ console.log("Loaded order:", val);
 }
 
 async function saveOrder(order) {
-// turn the order into text and save it to the file, hope this works!
+// changing order into text and saving to file really hope this works ok
   console.log("Saving order to " + dataPath, order);
   await fs.writeFile(dataPath, JSON.stringify(order, null, 2), 'utf8');
 }
